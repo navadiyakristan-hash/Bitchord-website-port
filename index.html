@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      // The extension trusts https://bitchord.in only (extension/site.config.ts),
+      // so www goes there before anything loads, keeping its path and query.
+      if (location.hostname === 'www.bitchord.in') location.replace('https://bitchord.in' + location.pathname + location.search + location.hash);
+      try {
+        var t = localStorage.getItem('bitchord:theme');
+        // Dark unless the listener chose otherwise; "system" follows the OS.
+        if (t === 'system') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        else if (t !== 'light') t = 'dark';
+        document.documentElement.dataset.theme = t;
+      } catch {}
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1f1f1f" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
+    <title>BitChord</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- DM Sans is the app's typeface (docs/apple-music-dom.md, "Font"). -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..800&display=swap"
+    />
+    <script type="module" crossorigin src="/assets/index-B8THVVjX.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-COiEfhsA.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-Dm4kInid.js">
+    <link rel="modulepreload" crossorigin href="/assets/queryClient-DcTP8JlY.js">
+    <link rel="modulepreload" crossorigin href="/assets/useMutation-wTAlnfL4.js">
+    <link rel="modulepreload" crossorigin href="/assets/useExtension-BAXzmZsh.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-BLdHbfdN.js">
+    <link rel="modulepreload" crossorigin href="/assets/bridge-z2COkLnr.js">
+    <link rel="modulepreload" crossorigin href="/assets/trackLog-CyDXzvcu.js">
+    <link rel="modulepreload" crossorigin href="/assets/innertube-BuWZ5r98.js">
+    <link rel="modulepreload" crossorigin href="/assets/trackMatcher-DHI4uiRL.js">
+    <link rel="modulepreload" crossorigin href="/assets/api-DBvF4nyE.js">
+    <link rel="modulepreload" crossorigin href="/assets/queries-Ch0iO63f.js">
+    <link rel="modulepreload" crossorigin href="/assets/http-BK5uOZJ1.js">
+    <link rel="modulepreload" crossorigin href="/assets/createLucideIcon-B1SVKVR3.js">
+    <link rel="modulepreload" crossorigin href="/assets/PageHeader-D4k3__Bm.js">
+    <link rel="modulepreload" crossorigin href="/assets/audio-lines-KWwLhhje.js">
+    <link rel="modulepreload" crossorigin href="/assets/trace-BMlk3s-m.js">
+    <link rel="modulepreload" crossorigin href="/assets/builder-Ch2mi_rN.js">
+    <link rel="modulepreload" crossorigin href="/assets/format-CuQ7h8Bm.js">
+    <link rel="modulepreload" crossorigin href="/assets/desktop-DPOCfn5R.js">
+    <link rel="modulepreload" crossorigin href="/assets/manifestFile-CEob9X5A.js">
+    <link rel="modulepreload" crossorigin href="/assets/exclusiveTransport-C8pAcwWC.js">
+    <link rel="modulepreload" crossorigin href="/assets/downloadedStore-D5wd1PdP.js">
+    <link rel="modulepreload" crossorigin href="/assets/models-YXOSDmjQ.js">
+    <link rel="modulepreload" crossorigin href="/assets/player-D3B8AwUJ.js">
+    <link rel="modulepreload" crossorigin href="/assets/Menu-U2SIJdrX.js">
+    <link rel="modulepreload" crossorigin href="/assets/chevron-right-Dfm4FgCW.js">
+    <link rel="modulepreload" crossorigin href="/assets/useDiscord-oQvSPiLN.js">
+    <link rel="modulepreload" crossorigin href="/assets/monitor-smartphone-ewixLDWz.js">
+    <link rel="modulepreload" crossorigin href="/assets/listenTogether-DU08Z0HA.js">
+    <link rel="modulepreload" crossorigin href="/assets/store-Cx4pjgtX.js">
+    <link rel="modulepreload" crossorigin href="/assets/settings-DfysrUuQ.js">
+    <link rel="modulepreload" crossorigin href="/assets/repository-3Y86scSG.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-BshxQsDQ.js">
+    <link rel="modulepreload" crossorigin href="/assets/upgrade-CsUUMW0A.js">
+    <link rel="modulepreload" crossorigin href="/assets/QualityBadge-DieqzelN.js">
+    <link rel="modulepreload" crossorigin href="/assets/motionArt-CnQ9fvPo.js">
+    <link rel="modulepreload" crossorigin href="/assets/resolve-CL_ve9t0.js">
+    <link rel="modulepreload" crossorigin href="/assets/useLyrics-DKS2UtL6.js">
+    <link rel="modulepreload" crossorigin href="/assets/web-CAtQPxhH.js">
+    <link rel="modulepreload" crossorigin href="/assets/utils-BK76ZqAQ.js">
+    <link rel="modulepreload" crossorigin href="/assets/resolver-BTKOjpRR.js">
+    <link rel="modulepreload" crossorigin href="/assets/fetchAudio-BzMNeZid.js">
+    <link rel="modulepreload" crossorigin href="/assets/premium-CGne2g5m.js">
+    <link rel="modulepreload" crossorigin href="/assets/versionSwitch-CuvJ01Yr.js">
+    <link rel="modulepreload" crossorigin href="/assets/Dialog-DVAePN6a.js">
+    <link rel="modulepreload" crossorigin href="/assets/ConfirmDialog-C19TMibA.js">
+    <link rel="modulepreload" crossorigin href="/assets/AutomixWarning-DUOKhJhB.js">
+    <link rel="modulepreload" crossorigin href="/assets/gc-CDJGTuD5.js">
+    <link rel="modulepreload" crossorigin href="/assets/analyzer-CJ2zaMhW.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BgD0h8v5.css">
+  <link rel="manifest" href="/manifest.webmanifest" />
+<link rel="apple-touch-icon" href="/icon-192.png" />
+</head>
+  <body>
+    <div id="root"></div>
+<script>if(location.protocol==="file:")document.getElementById("root").innerHTML="<p style='font:18px sans-serif;padding:2rem;color:gray'>BitChord can’t run from a file. Upload this folder to your web host, then open your site’s address.</p>";</script>
+  </body>
+</html>

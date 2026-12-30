@@ -1,0 +1,1 @@
+import{t as e}from"./queryClient-DcTP8JlY.js";import{t}from"./useExtension-BAXzmZsh.js";function n(){return e.getQueryData(t)?.bridge??null}export{n as t};
